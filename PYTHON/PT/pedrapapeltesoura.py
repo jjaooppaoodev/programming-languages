@@ -4,8 +4,8 @@ import os
 os.system("cls")
 
 
-computador = random.choice(["pedra", "papel", "tesoura"])
-  user = input("Escolhe pedra,papel ou tesoura: ").lower()
+computador = random.choice(["pedra", "papel", "tesoura"])  
+user = input("Escolhe pedra,papel ou tesoura: ").lower()
 
 
 print(f"O computador escolheu {computador}")
@@ -21,4 +21,3 @@ elif user == "papel" and computador == "pedra":
 
 else:
     print("Tu perdeste:c")
-
